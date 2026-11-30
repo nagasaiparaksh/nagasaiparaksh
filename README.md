@@ -20,7 +20,7 @@
 
 ```text
 🎓 B.Tech CSE @ SRM Institute of Science and Technology  ·  CGPA 9.4 / 10  ·  May 2027
-💼 AI Intern @ Upsta Analytics (LLM agents for financial automation)
+💼 AI Intern @ Upsta Analytics (Built LLM agents for financial automation)
 🔬 Research: terrain-robust camouflaged object detection (under review)
 🏆 IEEE Vortex Hackathon finalist, top among 200+ teams
 🎯 Looking for AI/ML, GenAI, Data Science and SDE roles
