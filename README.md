@@ -42,22 +42,27 @@ I turn messy, real-world workflows into working LLM systems. I build end to end,
 <td width="33%" valign="top">
 
 ### 📨 [AI Collections Agent](https://github.com/nagasaiparaksh/ai-collections-agent)
+
 Writes personalised overdue-invoice emails, SMS and call prep. Multi-agent workflow with a built-in quality gate, on a local LLM.
 
 `Python` `LangGraph` `RAG` `Pydantic` `Ollama` `SQLite`
 
 </td>
+
 <td width="33%" valign="top">
 
 ### 🔎 [Document Search (RAG)](https://github.com/nagasaiparaksh/llm-document-search-rag)
+
 Ask questions in plain language and get cited answers drawn only from your own documents. PDF upload becomes searchable automatically.
 
 `LangChain` `FAISS` `ChromaDB` `Ollama` `FastAPI`
 
 </td>
+
 <td width="33%" valign="top">
 
 ### ✨ [AI Prompt Craft](https://github.com/nagasaiparaksh/ai-prompt-craft)
+
 Generates, refines and evaluates prompts automatically, exposed as an API. **IEEE Vortex finalist.**
 
 `Python` `Ollama` `FastAPI` `LLMs`
@@ -115,13 +120,20 @@ Camouflage detectors trained on one terrain lose accuracy in others (desert, sno
 <div align="center">
 
 <img height="170" src="https://github-readme-stats.vercel.app/api?username=nagasaiparaksh&show_icons=true&theme=github_dark&hide_border=true&icon_color=2dd4bf&title_color=2dd4bf" alt="GitHub stats" />
+
 <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nagasaiparaksh&layout=compact&theme=github_dark&hide_border=true&title_color=2dd4bf" alt="Top languages" />
 
-<img src="https://streak-stats.demolab.com?user=nagasaiparaksh&theme=github-dark&hide_border=true&ring=2dd4bf&fire=2dd4bf&currStreakLabel=2dd4bf" alt="Streak" />
+<br />
 
-<img src="https://github-profile-trophy.vercel.app/?username=nagasaiparaksh&theme=darkhub&no-frame=true&row=1&column=7" alt="Trophies" />
+<img src="https://streak-stats.demolab.com?user=nagasaiparaksh&theme=github-dark&hide_border=true&ring=2dd4bf&fire=2dd4bf&currStreakLabel=2dd4bf" alt="GitHub Streak" />
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=nagasaiparaksh&bg_color=0d1117&color=2dd4bf&line=2dd4bf&point=ffffff&area=true&hide_border=true" alt="Activity graph" />
+<br />
+
+<img src="https://github-trophies.vercel.app/?username=nagasaiparaksh&theme=darkhub&no-frame=true&row=1&column=7" alt="GitHub Trophies" />
+
+<br />
+
+<img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=nagasaiparaksh&bg_color=0d1117&color=2dd4bf&line=2dd4bf&point=ffffff&area=true&hide_border=true" alt="GitHub Activity Graph" />
 
 </div>
 
