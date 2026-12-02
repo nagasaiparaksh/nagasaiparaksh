@@ -10,7 +10,6 @@
 
 ![Profile views](https://komarev.com/ghpvc/?username=nagasaiparaksh&label=Profile%20views&color=0f766e&style=flat-square)
 ![Followers](https://img.shields.io/github/followers/nagasaiparaksh?style=flat-square&logo=github&color=0f766e)
-![Repos](https://img.shields.io/github/stars/nagasaiparaksh?style=flat-square&logo=github&label=Stars&color=0f766e)
 
 </div>
 
@@ -19,8 +18,8 @@
 ## 👨‍💻 About me
 
 ```text
-🎓 B.Tech CSE @ SRM Institute of Science and Technology  ·  CGPA 9.4 / 10  ·  May 2027
-💼 AI Intern @ Upsta Analytics (Built LLM agents for financial automation)
+🎓 B.Tech CSE @ SRM Institute of Science and Technology  ·  CGPA 9.5 / 10  ·  May 2027
+💼 AI Intern @ UPSTA Analytics (Built LLM agents for financial automation)
 🔬 Research: terrain-robust camouflaged object detection (under review)
 🏆 IEEE Vortex Hackathon finalist, top among 200+ teams
 🎯 Looking for AI/ML, GenAI, Data Science and SDE roles
@@ -32,7 +31,7 @@ I turn messy, real-world workflows into working LLM systems. I build end to end,
 
 | | Role | When | Highlights |
 |---|---|---|---|
-| 🤖 | **AI Intern** · Upsta Analytics (Remote) | Jul 2026 – Present | LLM agents for AR reconciliation and cash-flow forecasting · invoice and bank-statement pipelines · transaction matching (1:1, 1:N, N:1, N:N) with confidence scores and discrepancy detection |
+| 🤖 | **AI Intern** · UPSTA Analytics (Remote) | Jul 2026 – Oct 2026 | LLM agents for AR reconciliation and cash-flow forecasting · invoice and bank-statement pipelines · transaction matching (1:1, 1:N, N:1, N:N) with confidence scores and discrepancy detection |
 | 🧪 | **ML Research Intern** · IIIT Allahabad | May – Jul 2025 | Multimodal fake-news detection in PyTorch · reusable preprocessing and evaluation modules · faster training with Automatic Mixed Precision |
 
 ## 🚀 Featured projects
@@ -129,11 +128,11 @@ Camouflage detectors trained on one terrain lose accuracy in others (desert, sno
 
 <br />
 
-<img src="https://github-trophies.vercel.app/?username=nagasaiparaksh&theme=darkhub&no-frame=true&row=1&column=7" alt="GitHub Trophies" />
+<img src="https://github-profile-trophy.vercel.app/?username=nagasaiparaksh&theme=darkhub&no-frame=true&row=1&column=7" alt="GitHub Trophies" />
 
 <br />
 
-<img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=nagasaiparaksh&bg_color=0d1117&color=2dd4bf&line=2dd4bf&point=ffffff&area=true&hide_border=true" alt="GitHub Activity Graph" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=nagasaiparaksh&bg_color=0d1117&color=2dd4bf&line=2dd4bf&point=ffffff&area=true&hide_border=true" alt="GitHub Activity Graph" />
 
 </div>
 
