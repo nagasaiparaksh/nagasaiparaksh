@@ -18,7 +18,7 @@
 ## 👨‍💻 About me
 
 ```text
-🎓 B.Tech CSE @ SRM Institute of Science and Technology  ·  CGPA 9.5 / 10  ·  May 2027
+🎓 B.Tech CSE @ SRM Institute of Science and Technology  ·  CGPA 9.4/ 10  ·  May 2027
 💼 AI Intern @ UPSTA Analytics (Built LLM agents for financial automation)
 🔬 Research: terrain-robust camouflaged object detection (under review)
 🏆 IEEE Vortex Hackathon finalist, top among 200+ teams
@@ -90,7 +90,7 @@ Camouflage detectors trained on one terrain lose accuracy in others (desert, sno
 **Languages, ML and backend**
 
 <p>
-<img src="https://skillicons.dev/icons?i=py,pytorch,tensorflow,fastapi,pandas,numpy&theme=dark" alt="languages and ML" />
+<img src="https://skillicons.dev/icons?i=py,pytorch,tensorflow,fastapi&theme=dark" alt="languages and ML" />
 </p>
 
 **Data, cloud and tools**
@@ -99,6 +99,8 @@ Camouflage detectors trained on one terrain lose accuracy in others (desert, sno
 <img src="https://skillicons.dev/icons?i=mysql,sqlite,aws,git,github,docker,linux,vscode&theme=dark" alt="data and tools" />
 </p>
 
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
 ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
 ![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge)
 ![Ollama](https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white)
@@ -118,7 +120,7 @@ Camouflage detectors trained on one terrain lose accuracy in others (desert, sno
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nagasaiparaksh&layout=compact&theme=github_dark&hide_border=true&title_color=2dd4bf" alt="Top languages" />
+<img height="170" src="https://github-stats-extended.vercel.app/api/top-langs/?username=nagasaiparaksh&layout=compact&theme=github_dark&hide_border=true&title_color=2dd4bf" alt="Top languages" />
 
 <br />
 
