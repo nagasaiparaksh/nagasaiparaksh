@@ -1,5 +1,5 @@
 <div align="center">
-
+  
 <img src="https://capsule-render.vercel.app/api?type=waving&height=190&color=0f766e&text=Y%20Naga%20Sai%20Paraksh&fontColor=ffffff&fontSize=46&fontAlignY=38&animation=fadeIn&desc=AI%20%2F%20ML%20Engineer%20%C2%B7%20LLM%20Systems%20%C2%B7%20Multi-Agent%20Workflows&descAlignY=60&descSize=17" alt="banner" />
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=2DD4BF&center=true&vCenter=true&width=680&lines=Building+LLM+agents+that+automate+real+work;RAG+systems+with+cited%2C+traceable+answers;Prompt+optimisation+as+an+API;IEEE+Vortex+Hackathon+Finalist+%7C+200%2B+teams;Open+to+AI%2FML+%C2%B7+GenAI+%C2%B7+Data+Science+%C2%B7+SDE+roles)](https://github.com/nagasaiparaksh)
