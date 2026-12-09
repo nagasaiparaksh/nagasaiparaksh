@@ -21,20 +21,31 @@
 
 ## 👨‍💻 About me
 
+<table>
+<tr>
+<td width="60%" valign="top">
+
 ```python
 class NagaSaiParaksh:
     education = "B.Tech CSE @ SRM IST · CGPA 9.4 / 10 (May 2027)"
     experience = [
-        "AI Intern @ UPSTA Analytics (LLM agents for financial automation)",
-        "ML Research Intern @ IIIT Allahabad (Multimodal fake-news detection)",
+        "AI Intern @ UPSTA Analytics (LLM agents for finance)",
+        "ML Research Intern @ IIIT Allahabad (Fake-news detection)",
     ]
-    research = "Terrain-robust camouflaged object detection with frozen SAM (under review)"
-    highlight = "IEEE Vortex Hackathon Finalist — top among 200+ teams"
-    focus = ["LLM Agents", "RAG Systems", "Multi-Agent Workflows", "MLOps & APIs"]
+    research = "Terrain-robust camouflaged object detection (under review)"
+    highlight = "IEEE Vortex Hackathon Finalist (200+ teams)"
+    focus = ["LLM Agents", "RAG Systems", "Multi-Agent Workflows", "APIs"]
     open_to = ["AI/ML", "GenAI", "Data Science", "SDE"]
 ```
 
 I turn messy, real-world workflows into working LLM systems. I build end to end, from data and model to API, on a strong core-CS base (DSA, OOP, DBMS, OS, Computer Networks).
+
+</td>
+<td width="40%" align="center" valign="middle">
+<img src="https://user-images.githubusercontent.com/74038190/225813708-98b745f2-7d22-48cf-9150-083f1b00d6c9.gif" width="340" alt="Pixel art Mario coding at a desk" />
+</td>
+</tr>
+</table>
 
 ## 💼 Experience
 
