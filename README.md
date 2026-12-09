@@ -1,6 +1,6 @@
 <div align="center">
-  
-<img src="https://capsule-render.vercel.app/api?type=waving&height=190&color=0f766e&text=Y%20Naga%20Sai%20Paraksh&fontColor=ffffff&fontSize=46&fontAlignY=38&animation=fadeIn&desc=AI%20%2F%20ML%20Engineer%20%C2%B7%20LLM%20Systems%20%C2%B7%20Multi-Agent%20Workflows&descAlignY=60&descSize=17" alt="banner" />
+
+<img src="https://capsule-render.vercel.app/api?type=waving&height=200&color=0:0d9488,50:0f766e,100:134e4a&text=Y%20Naga%20Sai%20Paraksh&fontColor=ffffff&fontSize=44&fontAlignY=38&animation=fadeIn&desc=AI%20%2F%20ML%20Engineer%20%C2%B7%20LLM%20Systems%20%C2%B7%20Multi-Agent%20Workflows&descAlignY=60&descSize=17" alt="banner" />
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=2DD4BF&center=true&vCenter=true&width=680&lines=Building+LLM+agents+that+automate+real+work;RAG+systems+with+cited%2C+traceable+answers;Prompt+optimisation+as+an+API;IEEE+Vortex+Hackathon+Finalist+%7C+200%2B+teams;Open+to+AI%2FML+%C2%B7+GenAI+%C2%B7+Data+Science+%C2%B7+SDE+roles)](https://github.com/nagasaiparaksh)
 
@@ -11,18 +11,27 @@
 ![Profile views](https://komarev.com/ghpvc/?username=nagasaiparaksh&label=Profile%20views&color=0f766e&style=flat-square)
 ![Followers](https://img.shields.io/github/followers/nagasaiparaksh?style=flat-square&logo=github&color=0f766e)
 
+<br />
+
+[About](#-about-me) · [Experience](#-experience) · [Projects](#-featured-projects) · [Research](#-research) · [Tech Stack](#-tech-stack) · [GitHub Stats](#-github-stats)
+
 </div>
 
 ---
 
 ## 👨‍💻 About me
 
-```text
-🎓 B.Tech CSE @ SRM Institute of Science and Technology  ·  CGPA 9.4/ 10  ·  May 2027
-💼 AI Intern @ UPSTA Analytics (Built LLM agents for financial automation)
-🔬 Research: terrain-robust camouflaged object detection (under review)
-🏆 IEEE Vortex Hackathon finalist, top among 200+ teams
-🎯 Looking for AI/ML, GenAI, Data Science and SDE roles
+```python
+class NagaSaiParaksh:
+    education = "B.Tech CSE @ SRM IST · CGPA 9.4 / 10 (May 2027)"
+    experience = [
+        "AI Intern @ UPSTA Analytics (LLM agents for financial automation)",
+        "ML Research Intern @ IIIT Allahabad (Multimodal fake-news detection)",
+    ]
+    research = "Terrain-robust camouflaged object detection with frozen SAM (under review)"
+    highlight = "IEEE Vortex Hackathon Finalist — top among 200+ teams"
+    focus = ["LLM Agents", "RAG Systems", "Multi-Agent Workflows", "MLOps & APIs"]
+    open_to = ["AI/ML", "GenAI", "Data Science", "SDE"]
 ```
 
 I turn messy, real-world workflows into working LLM systems. I build end to end, from data and model to API, on a strong core-CS base (DSA, OOP, DBMS, OS, Computer Networks).
@@ -31,8 +40,8 @@ I turn messy, real-world workflows into working LLM systems. I build end to end,
 
 | | Role | When | Highlights |
 |---|---|---|---|
-| 🤖 | **AI Intern** · UPSTA Analytics (Remote) | Jul 2026 – Oct 2026 | LLM agents for AR reconciliation and cash-flow forecasting · invoice and bank-statement pipelines · transaction matching (1:1, 1:N, N:1, N:N) with confidence scores and discrepancy detection |
-| 🧪 | **ML Research Intern** · IIIT Allahabad | May – Jul 2025 | Multimodal fake-news detection in PyTorch · reusable preprocessing and evaluation modules · faster training with Automatic Mixed Precision |
+| 🤖 | **AI Intern**<br>UPSTA Analytics (Remote) | Jul 2026 – Oct 2026 | LLM agents for AR reconciliation and cash-flow forecasting · invoice and bank-statement pipelines · transaction matching (`1:1`, `1:N`, `N:1`, `N:N`) with confidence scores and discrepancy detection |
+| 🧪 | **ML Research Intern**<br>IIIT Allahabad | May – Jul 2025 | Multimodal fake-news detection in PyTorch · reusable preprocessing and evaluation modules · faster training with Automatic Mixed Precision |
 
 ## 🚀 Featured projects
 
@@ -42,9 +51,11 @@ I turn messy, real-world workflows into working LLM systems. I build end to end,
 
 ### 📨 [AI Collections Agent](https://github.com/nagasaiparaksh/ai-collections-agent)
 
-Writes personalised overdue-invoice emails, SMS and call prep. Multi-agent workflow with a built-in quality gate, on a local LLM.
+> *Multi-agent workflow with a built-in quality gate*
 
-`Python` `LangGraph` `RAG` `Pydantic` `Ollama` `SQLite`
+Writes personalised overdue-invoice emails, SMS and call prep on a local LLM.
+
+<kbd>Python</kbd> <kbd>LangGraph</kbd> <kbd>RAG</kbd> <kbd>Pydantic</kbd> <kbd>Ollama</kbd> <kbd>SQLite</kbd>
 
 </td>
 
@@ -52,9 +63,11 @@ Writes personalised overdue-invoice emails, SMS and call prep. Multi-agent workf
 
 ### 🔎 [Document Search (RAG)](https://github.com/nagasaiparaksh/llm-document-search-rag)
 
-Ask questions in plain language and get cited answers drawn only from your own documents. PDF upload becomes searchable automatically.
+> *Cited answers grounded in your documents*
 
-`LangChain` `FAISS` `ChromaDB` `Ollama` `FastAPI`
+Ask questions in plain language and get traceable answers. Uploaded PDFs become searchable automatically.
+
+<kbd>LangChain</kbd> <kbd>FAISS</kbd> <kbd>ChromaDB</kbd> <kbd>Ollama</kbd> <kbd>FastAPI</kbd>
 
 </td>
 
@@ -62,9 +75,11 @@ Ask questions in plain language and get cited answers drawn only from your own d
 
 ### ✨ [AI Prompt Craft](https://github.com/nagasaiparaksh/ai-prompt-craft)
 
-Generates, refines and evaluates prompts automatically, exposed as an API. **IEEE Vortex finalist.**
+> *Automated prompt optimisation API · **IEEE Vortex Finalist***
 
-`Python` `Ollama` `FastAPI` `LLMs`
+Generates, refines and evaluates prompts automatically, exposed as a REST API.
+
+<kbd>Python</kbd> <kbd>Ollama</kbd> <kbd>FastAPI</kbd> <kbd>LLMs</kbd>
 
 </td>
 </tr>
@@ -75,29 +90,36 @@ Generates, refines and evaluates prompts automatically, exposed as an API. **IEE
 <details>
 <summary><b>Terrain-Robust Camouflaged Object Detection with a Frozen SAM</b> (under review) · click to expand</summary>
 
-<br>
+<br />
 
 With K. S. S. Tanwar, guided by Dr. MenagaDevi S.
 
 Camouflage detectors trained on one terrain lose accuracy in others (desert, snow), which matters for border surveillance and search-and-rescue. I proposed a **leave-one-terrain-out evaluation** with two new metrics, **terrain gap** and **recovery ratio**, and built a colour-camera-only detector that adapts to new terrain and double-checks its own uncertain predictions.
 
-`Python` `PyTorch` `SAM` `LoRA` `Wavelet Transforms`
+<kbd>Python</kbd> <kbd>PyTorch</kbd> <kbd>SAM</kbd> <kbd>LoRA</kbd> <kbd>Wavelet Transforms</kbd>
 
 </details>
 
 ## 🛠️ Tech stack
 
-**Languages, ML and backend**
+<div align="center">
 
-<p>
+<table>
+<tr>
+<th align="center">Languages, ML & Backend</th>
+<th align="center">Data, Cloud & Tools</th>
+</tr>
+<tr>
+<td align="center">
 <img src="https://skillicons.dev/icons?i=py,pytorch,tensorflow,fastapi&theme=dark" alt="languages and ML" />
-</p>
-
-**Data, cloud and tools**
-
-<p>
+</td>
+<td align="center">
 <img src="https://skillicons.dev/icons?i=mysql,sqlite,aws,git,github,docker,linux,vscode&theme=dark" alt="data and tools" />
-</p>
+</td>
+</tr>
+</table>
+
+<br />
 
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
@@ -110,29 +132,28 @@ Camouflage detectors trained on one terrain lose accuracy in others (desert, sno
 ![ChromaDB](https://img.shields.io/badge/ChromaDB-FF6446?style=for-the-badge)
 ![Transformers](https://img.shields.io/badge/Transformers-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
 
+</div>
+
 ## 🏅 Certifications
+
+<div align="center">
 
 ![AWS](https://img.shields.io/badge/AWS-Generative%20AI%20Practitioner-232F3E?style=flat-square&logo=amazonaws&logoColor=white)
 ![NPTEL](https://img.shields.io/badge/NPTEL-Introduction%20to%20Machine%20Learning-0f766e?style=flat-square)
 ![NPTEL](https://img.shields.io/badge/NPTEL-Database%20Management%20Systems-0f766e?style=flat-square)
 
+</div>
+
 ## 📊 GitHub stats
 
 <div align="center">
 
-<img height="170" src="https://github-stats-extended.vercel.app/api/top-langs/?username=nagasaiparaksh&layout=compact&theme=github_dark&hide_border=true&title_color=2dd4bf" alt="Top languages" />
+<p>
+  <img height="165" src="https://github-stats-extended.vercel.app/api?username=nagasaiparaksh&show_icons=true&hide_rank=true&theme=github_dark&hide_border=true&title_color=2dd4bf&icon_color=2dd4bf&text_color=c9d1d9&bg_color=0d1117" alt="GitHub Stats" />
+  <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=nagasaiparaksh&layout=compact&theme=github_dark&hide_border=true&title_color=2dd4bf&text_color=c9d1d9&bg_color=0d1117" alt="Top Languages" />
+</p>
 
-<br />
-
-<img src="https://streak-stats.demolab.com?user=nagasaiparaksh&theme=github-dark&hide_border=true&ring=2dd4bf&fire=2dd4bf&currStreakLabel=2dd4bf" alt="GitHub Streak" />
-
-</div>
-
-## 🐍 Contribution snake
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/nagasaiparaksh/nagasaiparaksh/output/github-snake-dark.svg" alt="Contribution snake" />
+<img src="https://streak-stats.demolab.com?user=nagasaiparaksh&theme=github-dark&hide_border=true&background=0d1117&ring=2dd4bf&fire=2dd4bf&currStreakLabel=2dd4bf" alt="GitHub Streak" />
 
 </div>
 
@@ -142,6 +163,6 @@ Camouflage detectors trained on one terrain lose accuracy in others (desert, sno
 
 📫 **Let's talk about AI/ML, GenAI or SDE roles:** [LinkedIn](https://linkedin.com/in/nagasaiparaksh) · [Email](mailto:nagasaiparaksh@gmail.com)
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=100&color=0f766e&section=footer" alt="footer" />
+<img src="https://capsule-render.vercel.app/api?type=waving&height=100&color=0:134e4a,50:0f766e,100:0d9488&section=footer" alt="footer" />
 
 </div>
