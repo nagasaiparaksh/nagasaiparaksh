@@ -2,7 +2,7 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=190&color=0:0d9488,50:0f766e,100:134e4a&text=Naga%20Sai%20Paraksh&fontColor=ffffff&fontSize=42&fontAlignY=38&animation=fadeIn&desc=CSE%20Undergraduate%20%7C%20AI%20Applications%20%7C%20Backend%20Engineering&descAlignY=60&descSize=16" width="100%" alt="Profile banner" />
+<img src="https://capsule-render.vercel.app/api?type=waving&height=190&color=0:0d9488,50:0f766e,100:134e4a&text=Naga%20Sai%20Paraksh&fontColor=ffffff&fontSize=42&fontAlignY=38&animation=fadeIn&desc=Computer%20Science%20Undergraduate%20%7C%20AI%20%2F%20ML%20%7C%20Backend%20Engineering&descAlignY=60&descSize=16" width="100%" alt="Profile banner" />
 
 <a href="https://linkedin.com/in/nagasaiparaksh">
   <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn" />
@@ -18,22 +18,45 @@
 
 ---
 
-## About Me
+## 👨‍💻 About Me
 
-I'm a Computer Science undergraduate at **SRM Institute of Science and Technology**, interested in building practical AI applications and understanding the engineering behind them.
+```python
+class NagaSaiParaksh:
+    education = "B.Tech CSE @ SRM IST"
+    cgpa = "9.4/10"
+    graduation = "May 2027"
 
-- 🎓 B.Tech in Computer Science and Engineering
-- 📊 CGPA: 9.4/10
-- 📅 Expected graduation: May 2027
-- 💼 Previously worked as an AI Intern at UPSTA Analytics and an ML Research Intern at IIIT Allahabad.
-- 🔬 Working on research in terrain-robust camouflaged object detection.
-- 🏆 IEEE Vortex Hackathon finalist (200+ teams).
+    experience = [
+        "AI Intern @ UPSTA Analytics",
+        "ML Research Intern @ IIIT Allahabad"
+    ]
 
-My current focus is on Python development, LLM-powered applications, retrieval systems, agent workflows, and computer vision.
+    research = "Terrain-Robust Camouflaged Object Detection"
 
-I prefer building systems where the implementation can be examined, tested, and explained—not just applications that wrap an API.
+    interests = [
+        "AI/ML Engineering",
+        "LLM Applications",
+        "Retrieval-Augmented Generation",
+        "Multi-Agent Workflows",
+        "Backend Engineering"
+    ]
 
-## Experience
+    currently_learning = [
+        "Data Structures and Algorithms",
+        "Object-Oriented Programming",
+        "Operating Systems",
+        "Database Systems",
+        "Machine Learning"
+    ]
+```
+
+I'm a Computer Science undergraduate interested in building practical AI applications and understanding the engineering behind them.
+
+My work includes LLM-powered applications, retrieval systems, agent workflows, backend development, and computer vision research.
+
+I focus on implementing complete workflows, testing their behaviour, and understanding the trade-offs behind the design decisions.
+
+## 💼 Experience
 
 ### AI Intern — UPSTA Analytics
 *July 2026 – October 2026*
@@ -42,7 +65,7 @@ Worked on AI-driven workflows for accounts receivable reconciliation and cash-fl
 
 - Worked with invoice and bank-statement processing workflows.
 - Worked on transaction matching across `1:1`, `1:N`, `N:1`, and `N:N` cases.
-- Explored confidence scoring and discrepancy detection for financial reconciliation.
+- Worked on confidence scoring and discrepancy detection.
 - Contributed to LLM-driven workflows for finance-related tasks.
 
 ### ML Research Intern — IIIT Allahabad
@@ -54,209 +77,202 @@ Worked on multimodal fake-news detection using PyTorch.
 - Developed reusable modules for the experimentation workflow.
 - Used Automatic Mixed Precision during model training.
 
-## Featured Projects
+## 🚀 Featured Projects
 
 ### 1. [AI Collections Agent](https://github.com/nagasaiparaksh/ai-collections-agent)
 
-**A workflow-driven AI application for overdue-invoice communication.**
+**An AI-assisted workflow for overdue-invoice communication.**
 
-The system generates personalised email, SMS, and call-preparation drafts using invoice information, customer history, and collection policies.
+The application prepares personalised email, SMS, and call-preparation drafts using invoice information, customer history, and collection policies.
 
-**Implementation:**
+**Implementation details:**
 
 - **Workflow orchestration:** Uses LangGraph to coordinate context loading, risk assessment, policy retrieval, drafting, and quality checks.
-- **Risk assessment:** Uses a deterministic 0–100 scoring system based on overdue duration, invoice amount, late-payment history, and customer tenure.
-- **Policy retrieval:** Uses TF-IDF retrieval over policy documents to provide relevant communication rules.
-- **Structured generation:** Validates generated drafts against a Pydantic schema.
-- **Quality gate:** Checks invoice details, amounts, due dates, prohibited language, and SMS length. Failed drafts can be regenerated.
-- **Human escalation:** Routes drafts for human review when quality checks fail repeatedly.
-- **Persistence:** Uses SQLite for storing drafts and caching repeated prompts.
+- **Risk assessment:** Uses a deterministic scoring system based on invoice and customer-related factors.
+- **Policy retrieval:** Uses TF-IDF retrieval to find relevant collection policies.
+- **Structured generation:** Validates generated drafts using Pydantic schemas.
+- **Quality gate:** Checks generated outputs against configured rules before accepting them.
+- **Failure handling:** Supports retries and human escalation when validation fails.
+- **Persistence:** Uses SQLite for storing application data and caching.
 
-**Engineering decisions worth exploring:** deterministic rules versus LLM decisions, bounded retries, validation, caching, and human-in-the-loop escalation.
+**Engineering focus:** Workflow orchestration, deterministic business rules, structured outputs, validation, and failure handling.
 
-**Stack:** `Python` `LangGraph` `Pydantic` `SQLite` `Ollama`
+`Python` `LangGraph` `Pydantic` `SQLite` `Ollama`
 
 ---
 
 ### 2. [LLM Document Search – RAG](https://github.com/nagasaiparaksh/llm-document-search-rag)
 
-**A document question-answering system that produces answers grounded in uploaded documents.**
+**A document question-answering application that grounds responses in uploaded documents.**
 
-Instead of relying on a model's general knowledge, the application retrieves relevant passages from indexed documents and uses them to generate answers with citations.
+The system indexes document content, retrieves relevant passages, and uses them as context when generating answers.
 
-**Implementation:**
+**Implementation details:**
 
 - Supports PDF, Markdown, and text document ingestion.
-- Uses page-aware loading and recursive character-based text splitting.
-- Generates embeddings using locally hosted Ollama embedding models.
-- Supports FAISS and ChromaDB as interchangeable vector stores.
-- Retrieves relevant passages using top-k search and a relevance threshold.
-- Returns citations containing source file, page number, similarity score, and text snippet.
-- Uses an abstention response when relevant information cannot be found.
-- Uses a content-hash manifest to avoid unnecessarily re-indexing unchanged documents.
-- Includes an offline backend for testing without a locally hosted LLM.
+- Uses document loading and text-splitting workflows.
+- Generates embeddings using locally hosted Ollama models.
+- Supports FAISS and ChromaDB vector stores.
+- Retrieves relevant passages using similarity search.
+- Maintains source metadata for citation traceability.
+- Supports an abstention response when relevant information cannot be retrieved.
 
-**Engineering decisions worth exploring:** chunking strategy, retrieval quality, relevance thresholds, citation grounding, and vector-store trade-offs.
+**Engineering focus:** Document processing, embedding generation, vector search, retrieval quality, and source attribution.
 
-**Stack:** `Python` `LangChain` `FAISS` `ChromaDB` `Ollama`
+`Python` `LangChain` `FAISS` `ChromaDB` `Ollama`
 
 ---
 
 ### 3. [AI Prompt Craft](https://github.com/nagasaiparaksh/ai-prompt-craft)
 
-**A prompt generation and optimisation service built around an iterative evaluation workflow.**
+**A prompt generation and refinement application for language models.**
 
-The application generates prompts from task requirements, evaluates their quality, and refines them based on identified weaknesses.
+The application helps users generate prompts, refine them, and evaluate different iterations.
 
-**Implementation:**
+**Implementation details:**
 
-- Exposes prompt operations through a FastAPI REST API.
-- Generates structured prompts from task descriptions and constraints.
-- Evaluates prompts using heuristic checks and an LLM-based evaluator.
-- Supports custom test cases for evaluating generated prompts.
-- Uses an iterative refinement loop to improve prompts towards a target score.
-- Stores prompt versions in SQLite.
-- Provides endpoints for generation, evaluation, refinement, and optimisation.
+- Exposes prompt-related operations through FastAPI.
+- Integrates open-source language models through Ollama.
+- Supports prompt generation, refinement, and evaluation.
+- Maintains prompt version history for tracking iterations.
+- Provides backend APIs for interacting with the prompt workflows.
 
-**Engineering decisions worth exploring:** evaluation criteria, iterative optimisation, test-case-based assessment, and stopping conditions.
+**Engineering focus:** LLM integration, prompt refinement, evaluation workflows, and REST API development.
 
-**Stack:** `Python` `FastAPI` `Ollama` `SQLite`
+`Python` `FastAPI` `Ollama` `SQLite`
 
 ---
 
 ### 4. [Notebook Companion](https://github.com/nagasaiparaksh/notebook-companion)
 
-**A voice-first AI notebook application for creating, organising, and interacting with study notes.**
+**An AI-powered notebook assistant for interacting with personal notes.**
 
-The application combines notebook management with conversational AI and voice interaction.
+The application combines a Python backend with a TypeScript frontend to provide an AI-assisted notebook experience.
 
-**Implementation:**
+- Built a backend and frontend application architecture.
+- Integrated conversational AI functionality with notebook content.
+- Connected frontend interactions with backend services.
+- Developed features for working with and understanding stored notes.
 
-- Built with a Python backend and a TypeScript frontend.
-- Supports voice-based dictation, notebook commands, and questions about notes.
-- Supports interactions with notebook content and generated visual material.
-- Includes study features such as quizzes and flashcards.
-- Supports document import and export workflows.
+**Engineering focus:** Full-stack development, frontend/backend integration, and AI-powered applications.
 
-**Live application:** [Notebook Companion](https://notebook-companion.onrender.com)
-
-**Stack:** `Python` `TypeScript` `LLM APIs`
+`Python` `TypeScript` `React`
 
 ---
 
 ### 5. [Customer Support Resolution Agent](https://github.com/nagasaiparaksh/customer-support-resolution-agent)
 
-**An AI-assisted customer support workflow with explicit business rules and human escalation.**
+**An AI-assisted workflow for handling customer support requests.**
 
-- Uses LangGraph to coordinate customer support operations.
-- Uses FastAPI to expose application functionality.
-- Separates business decisions, such as refund or escalation rules, from language-model processing.
-- Integrates customer lookup and external API interactions.
-- Includes a mock integration and offline tests for development.
+The application coordinates complaint handling, customer-data lookup, and support-related operations.
 
-**Engineering decisions worth exploring:** policy-based decisions, model fallbacks, API failures, and escalation handling.
+- Uses an agent workflow to process customer requests.
+- Supports customer-data lookup.
+- Integrates external APIs for support-related operations.
+- Separates application logic from language-model interactions.
+- Includes tests and mock integrations for development.
 
-**Stack:** `Python` `LangGraph` `FastAPI` `SQLite`
+**Engineering focus:** Agent workflows, API integration, backend logic, and testing.
 
-## Research
+`Python` `LangGraph` `FastAPI`
+
+## 🔬 Research
 
 ### Terrain-Robust Camouflaged Object Detection with a Frozen SAM
 
-**Status:** Under review  
+<details>
+<summary><strong>Research details — Under Review</strong></summary>
+
 **Research collaboration:** K. S. S. Tanwar  
 **Research guidance:** Dr. MenagaDevi S.
 
 This research investigates how camouflaged object detection models generalise across different terrain environments.
 
-A model trained on one environment may struggle when the visual distribution changes. The work studies this problem across terrain categories including forest, desert, snow, rocky, and aquatic environments.
+The work studies terrain categories including forest, desert, snow, rocky, and aquatic environments, where changes in visual conditions can affect detection performance.
 
 **Research directions:**
 
-- A leave-one-terrain-out evaluation protocol for studying generalisation to unseen terrain categories.
-- Investigation of Terrain Gap and Recovery Ratio as metrics for analysing cross-terrain performance and adaptation.
+- Leave-one-terrain-out evaluation to study generalisation to unseen terrain categories.
+- Investigation of Terrain Gap and Recovery Ratio as proposed evaluation metrics.
 - A colour-image-based detection pipeline using a frozen Segment Anything Model (SAM).
 - Exploration of LoRA-based adaptation and wavelet-based feature processing.
 - Investigation of uncertainty-aware prediction refinement.
 
-**Evaluation transparency:** I am not presenting numerical performance improvements as established results here. Baseline comparisons, ablation studies, metric validation, and reproducible evaluation results should accompany the research once the experiments are finalised.
+**Research focus:** Computer vision, camouflaged object detection, domain generalisation, and cross-terrain evaluation.
 
-**Research areas:** `Computer Vision` `Camouflaged Object Detection` `Domain Generalisation` `SAM` `LoRA` `Wavelet Transforms`
+**Framework:** Python, PyTorch.
 
-**Framework:** `Python` `PyTorch`
+**Evaluation status:** Experimental results, baseline comparisons, and ablation studies will be reported once the evaluation is finalised. No numerical improvement claims are made here.
 
-## Engineering Practices
+</details>
 
-Some implementation decisions I have worked with across my projects:
-
-| Area | Example from my projects |
-|---|---|
-| Validation | Pydantic schemas and rule-based checks for generated financial communication |
-| Failure handling | Bounded regeneration attempts and human escalation |
-| Retrieval | Relevance filtering, source citations, and abstention when evidence is missing |
-| Data management | SQLite persistence, prompt caching, and content-hash-based document indexing |
-| Testing | Pytest suites and offline/mock model backends |
-| API development | FastAPI endpoints for document search, prompt operations, and support workflows |
-
-These are implementation examples from my repositories, not claims of mastery across every area of software engineering.
-
-## Open-Source Contributions
+## 🌐 Open-Source Contributions
 
 Most of my public work so far has been in repositories that I built myself.
 
-**External open-source contributions:** I do not currently have merged contributions to other projects listed here.
+I am working towards contributing to established open-source codebases, with a focus on:
 
-My next goal is to build credibility through contributions to established codebases—starting with understandable issues, tests, bug fixes, and documentation, then progressing to larger changes.
+- Understanding existing codebases and their architecture.
+- Fixing bugs and improving existing functionality.
+- Writing tests and improving documentation.
+- Responding to maintainer feedback and code reviews.
 
-I will add contributions here with links to the repository, pull request, and review outcome once they are completed.
+**External merged contributions:** Not listed yet. I will add contributions here with links to the relevant repositories and pull requests once they are merged.
 
-## Technology Stack
-
-These are the technologies used in my public projects and research. They do not imply equal depth or professional expertise in every tool.
-
-**Primary language**
-
-- Python
-
-**Backend and persistence**
-
-- FastAPI
-- SQLite
-
-**LLM applications and orchestration**
-
-- LangGraph
-- LangChain
-- Ollama
-- Pydantic
-
-**Retrieval**
-
-- FAISS
-- ChromaDB
-
-**Machine learning research**
-
-- PyTorch
-
-**Testing**
-
-- pytest
-
-## Certifications and Coursework
-
-- AWS Generative AI Practitioner
-- NPTEL — Introduction to Machine Learning
-- NPTEL — Database Management Systems
-
-## Contact
-
-I'm open to opportunities and conversations involving AI/ML engineering, Generative AI, software development, and research.
-
-- **LinkedIn:** [linkedin.com/in/nagasaiparaksh](https://linkedin.com/in/nagasaiparaksh)
-- **Email:** [nagasaiparaksh@gmail.com](mailto:nagasaiparaksh@gmail.com)
-- **GitHub:** [github.com/nagasaiparaksh](https://github.com/nagasaiparaksh)
+## 🛠️ Tech Stack
 
 <div align="center">
+
+<table>
+<tr>
+<th align="center">Languages, ML & Backend</th>
+<th align="center">Data, Cloud & Tools</th>
+</tr>
+<tr>
+<td align="center">
+<img src="https://skillicons.dev/icons?i=py,pytorch,tensorflow,fastapi&theme=dark" alt="Languages and ML tools" />
+</td>
+<td align="center">
+<img src="https://skillicons.dev/icons?i=mysql,sqlite,aws,git,github,docker,linux,vscode&theme=dark" alt="Data and development tools" />
+</td>
+</tr>
+</table>
+
+</div>
+
+## 🏅 Certifications
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/AWS-Generative%20AI%20Practitioner-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white" alt="AWS Generative AI Practitioner" />
+<img src="https://img.shields.io/badge/NPTEL-Introduction%20to%20Machine%20Learning-1F4E79?style=for-the-badge" alt="NPTEL Introduction to Machine Learning" />
+<img src="https://img.shields.io/badge/NPTEL-Database%20Management%20Systems-1F4E79?style=for-the-badge" alt="NPTEL Database Management Systems" />
+
+</div>
+
+## 📊 GitHub Stats
+
+<div align="center">
+
+<img height="165" src="https://github-stats-extended.vercel.app/api?username=nagasaiparaksh&show_icons=true&hide_rank=true&theme=github_dark&hide_border=true&title_color=2dd4bf&icon_color=2dd4bf&text_color=c9d1d9&bg_color=0d1117" alt="GitHub Stats" />
+
+<img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=nagasaiparaksh&layout=compact&theme=github_dark&hide_border=true&title_color=2dd4bf&text_color=c9d1d9&bg_color=0d1117" alt="Top Languages" />
+
+<img src="https://streak-stats.demolab.com?user=nagasaiparaksh&theme=github-dark&hide_border=true&background=0d1117&ring=2dd4bf&fire=2dd4bf&currStreakLabel=2dd4bf" alt="GitHub Streak" />
+
+</div>
+
+---
+
+## 📫 Contact
+
+<div align="center">
+
+Let's connect about AI/ML, Generative AI, research, and software engineering opportunities.
+
+<a href="https://linkedin.com/in/nagasaiparaksh">LinkedIn</a> ·
+<a href="mailto:nagasaiparaksh@gmail.com">Email</a> ·
+<a href="https://github.com/nagasaiparaksh">GitHub</a>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&height=100&color=0:134e4a,50:0f766e,100:0d9488&section=footer" width="100%" alt="Footer banner" />
 
